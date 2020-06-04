@@ -1,4 +1,24 @@
 
+## Objectifs de la gouvernance
+
+Le projet `UtilitR` est une **initiative des agents de l'Insee en poste dans des directions métiers pour répondre à un besoin qu'ils ont identifié: la constitution d'une documentation partagée sur l'utilisation de `R` à l'Insee**. 
+
+Ce projet a pris la forme d'un projet collaboratif, évolutif, *open source*, horizontal et ouvert à tous, auquel tous les agents peuvent contribuer.** Il est actuellement mené par un groupe informel d'agents de l'Insee et du SSP.
+
+Tous les contributeurs reconnaissent que ce fonctionnement informel est efficace dans la phase de lancement, mais que la poursuite à long terme du projet requiert la mise en place d'une gouvernance adaptée qui lui donnerait une existence institutionnelle. Cette gouvernance devrait répondre à deux objectifs:
+
+- Assurer la pérennité du projet, en lui donnant une place précise et durable dans l'environnement institutionnel de l'Insee ;
+- Garantir le maintien du fonctionnement collaboratif et horizontal qui fait l'originalité d'`UtilitR`.
+
+
+## 
+
+
+
+
+
+
+
 ## Gouvernance
 La question de l'organisation de la maîtrise d'ouvrage et de la gouvernance du projet est évidemment centrale pour la poursuite à long terme de celui-ci. Un équilibre sera nécessaire entre l'institutionnalisation du projet et une démarche collaborative dont tout le monde s'accorde à saluer l'efficacité. L'utilisation de termes déjà réconnus à l'Insee comme "maîtrise d'ouvrage", et plus généralement l'inscription dans des structures et de logiques préexsitantes permettra de renforcer l'intelligibilité du projet.
 
