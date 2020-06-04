@@ -1,9 +1,8 @@
-
 ## Objectifs de la gouvernance
 
-Le projet `UtilitR` est une **initiative des agents de l'Insee en poste dans des directions métiers pour répondre à un besoin qu'ils ont identifié: la constitution d'une documentation partagée sur l'utilisation de `R` à l'Insee**. 
+Le projet `UtilitR` est une initiative des agents de l'Insee en poste dans des directions métiers pour répondre à un besoin qu'ils ont identifié: la constitution d'une documentation partagée sur l'utilisation de `R` à l'Insee. 
 
-Ce projet a pris la forme d'un projet collaboratif, évolutif, *open source*, horizontal et ouvert à tous, auquel tous les agents peuvent contribuer.** Il est actuellement mené par un groupe informel d'agents de l'Insee et du SSP.
+Ce projet a pris la forme d'un **projet collaboratif, évolutif, *open source*, horizontal et ouvert à tous, auquel tous les agents peuvent contribuer**. Il est actuellement mené par un groupe informel d'agents de l'Insee et du SSP.
 
 Tous les contributeurs reconnaissent que ce fonctionnement informel est efficace dans la phase de lancement, mais que la poursuite à long terme du projet requiert la mise en place d'une gouvernance adaptée qui lui donnerait une existence institutionnelle. Cette gouvernance devrait répondre à deux objectifs:
 
@@ -11,10 +10,13 @@ Tous les contributeurs reconnaissent que ce fonctionnement informel est efficace
 - Garantir le maintien du fonctionnement collaboratif et horizontal qui fait l'originalité d'`UtilitR`.
 
 
-## 
+## Proposition de gouvernance
 
+### Rattachement du projet `UtilitR` au réseau LS²
 
+**Le principe central de la gouvernance est que le projet `UtilitR` est mené et dirigé par et pour les agents de l'Insee utilisateurs de `R`.** Nous proposons donc que le projet soit rattaché au réseau LS², dont les objectifs et le fonctionnement sont similaires à ceux du projet.
 
+Plus précisément, un groupe de travail permanent est mis en place au sein du réseau LS² pour rédiger et maintenir une documentation sur `R` adaptée à l'environnement de travail des agents de l'Insee. Ce groupe de travail prend le nom de "projet `UtilitR`" et assure la maîtrise d'oeuvre du projet. L'instance de pilotage du réseau LS² en assure la maîtrise d'ouvrage.
 
 
 
