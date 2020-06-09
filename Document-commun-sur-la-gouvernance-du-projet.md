@@ -23,7 +23,7 @@ On peut proposer une gouvernance à deux étages:
     - Une maîtrise d'ouvrage traditionnelle;
     - Un comité de parrainage regroupant les parties prenantes (DPII, Diit, Unissi, réseau LS2).
 
-Il est proposé de ne pas trancher le second point à ce stade, et d'attendre la finalisation/diffusion de la première version d'`UtilitR`.
+Il est proposé de ne pas trancher le second point à ce stade, et d'attendre la finalisation/diffusion de la première version d'`UtilitR` ; quoiqu'il arrive, `UtilitR` a étét, est et sera soutenu par le réseau LS<sup>2</sup> et le DPII.
 
 ### Fonctionnement du groupe de travail
 
