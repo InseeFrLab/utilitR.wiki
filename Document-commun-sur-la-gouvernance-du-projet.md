@@ -4,11 +4,11 @@ Le projet `UtilitR` est une initiative des agents de l'Insee en poste dans des d
 
 Ce projet a pris la forme d'un **projet collaboratif, évolutif, *open source*, horizontal et ouvert à tous, auquel tous les agents peuvent contribuer**. Il est actuellement mené par un groupe informel d'agents de l'Insee et du SSP.
 
-Tous les contributeurs reconnaissent que ce fonctionnement informel est efficace dans la phase de lancement, mais que la poursuite à long terme du projet requiert la mise en place d'une gouvernance adaptée qui lui donnerait une existence institutionnelle. Cette gouvernance devrait répondre à deux objectifs:
+Tous les contributeurs reconnaissent que ce fonctionnement informel est efficace dans la phase de lancement, mais que la poursuite à long terme du projet requiert la mise en place d'une gouvernance adaptée qui lui donnerait une existence institutionnelle. Cette gouvernance devrait répondre à trois objectifs:
 
 - Assurer la pérennité du projet, en lui donnant une place précise et durable dans l'environnement institutionnel de l'Insee;
+- Assurer la visibilité et la diffusion de la documentation et son appropriation par l'ensemble des acteurs;
 - Garantir le maintien du fonctionnement collaboratif et horizontal qui fait l'originalité d'`UtilitR`.
-
 
 ## Proposition de gouvernance
 
@@ -18,8 +18,12 @@ Tous les contributeurs reconnaissent que ce fonctionnement informel est efficace
 
 On peut proposer une gouvernance à deux étages:
 
-- Un groupe de travail permanent est mis en place pour rédiger et maintenir une documentation sur `R` adaptée à l'environnement de travail des agents de l'Insee. Ce groupe de travail prend le nom de "projet `UtilitR`" et assure la direction du projet.
-- Ce groupe de travail est rattaché à une autre instance (réseau LS2? Diit? à préciser) qui assure le pilotage global du projet `UtilitR` (animation, appel à participation au groupe de travail, organisation de réunions de travail...).
+- Premier étage: un groupe de travail permanent est mis en place pour rédiger et maintenir une documentation sur `R` adaptée à l'environnement de travail des agents de l'Insee. Ce groupe de travail prend le nom de "projet `UtilitR`" et assure la direction du projet.
+- Second étage: le groupe de travail est supervisé/accompagné par une autre instance qui assure l'insertion d'`UtilitR` dans l'environnement institutionnel de l'Insee. Cette autre instance peut prendre différentes formes, parmi lesquelles:
+    - Une maîtrise d'ouvrage traditionnelle;
+    - Un comité de parrainage regroupant les parties prenantes (DPII, Diit, Unissi, réseau LS2).
+
+Il est proposé de ne pas trancher le second point à ce stade, et d'attendre la finalisation/diffusion de la première version d'`UtilitR`.
 
 ### Fonctionnement du groupe de travail
 
