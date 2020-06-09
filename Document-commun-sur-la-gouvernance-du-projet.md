@@ -12,7 +12,7 @@ Tous les contributeurs reconnaissent que ce fonctionnement informel est efficace
 
 ## Proposition de gouvernance
 
-**Le principe central de la gouvernance est que le projet `UtilitR` est mené et dirigé par les agents de l'Insee utilisateurs de `R`.** 
+**Le principe central de la gouvernance est que le projet `UtilitR` est mené et dirigé par les agents du système statistique public utilisateurs de `R`.** 
 
 ### Organisation
 
