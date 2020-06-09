@@ -21,9 +21,9 @@ On peut proposer une gouvernance à deux étages:
 - Premier étage: un groupe de travail permanent est mis en place pour rédiger et maintenir une documentation sur `R` adaptée à l'environnement de travail des agents de l'Insee. Ce groupe de travail prend le nom de "projet `UtilitR`" et assure la direction du projet.
 - Second étage: le groupe de travail est supervisé/accompagné par une autre instance qui assure l'insertion d'`UtilitR` dans l'environnement institutionnel de l'Insee. Cette autre instance peut prendre différentes formes, parmi lesquelles:
     - Une maîtrise d'ouvrage traditionnelle;
-    - Un comité de parrainage regroupant les parties prenantes (DPII, Diit, Unissi, réseau LS2).
+    - Un comité de parrainage regroupant les parties prenantes (DPII, Diit, Unissi, réseau LS2), qui pourrait assurer une forme de maîtrise d'ouvrage collégiale.
 
-Il est proposé de ne pas trancher le second point à ce stade, et d'attendre la finalisation/diffusion de la première version d'`UtilitR` ; quoiqu'il arrive, `UtilitR` a été, est et sera soutenu par le réseau LS<sup>2</sup> et le DPII.
+Il est proposé de ne pas trancher le second point dans l'immédiat, et d'attendre la finalisation/diffusion de la première version d'`UtilitR` (vers septembre-octobre 2020) pour définir la gouvernance; quoiqu'il arrive, `UtilitR` a été, est et sera soutenu par le réseau LS<sup>2</sup> et le DPII.
 
 ### Fonctionnement du groupe de travail
 
