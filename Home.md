@@ -12,4 +12,5 @@ Liste des CR disponibles:
 * Compte-rendu du point d'étape du 3 juillet 2020: [ici](CR/CR_2020_07_03)
 * Compte-rendu du point d'étape du 24 août 2020: [ici](CR/CR_2020_08_24)
 * Compte-rendu du point d'étape du 10 octobre 2020: [ici](CR/CR_2020_10_02)
+* Compte-rendu du point d'étape du 12 décembre 2020: [ici](CR/CR_2020_12_04)
 
