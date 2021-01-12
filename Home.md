@@ -1,4 +1,10 @@
-Liste des ressources disponibles:
+Cette page présente quelques ressources complémentaires à la
+documentation.
+
+Document sur la gouvernance d'`UtilitR` disponible
+[ici](Document-commun-sur-la-gouvernance-du-projet)
+
+Liste des CR disponibles:
 
 * Compte-rendu du point d'étape du 8 avril 2020: [ici](CR/CR_2020_04_08)
 * Compte-rendu du point d'étape du 6 mai 2020: [ici](CR/CR_2020_05_06)
