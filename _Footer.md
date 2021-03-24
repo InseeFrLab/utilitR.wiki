@@ -1,0 +1,1 @@
+<img src="https://raw.githubusercontent.com/InseeFrLab/utilitR/master/resources/logo-utilitr.png" alt="" data-canonical-src="https://raw.githubusercontent.com/InseeFrLab/utilitR/master/resources/logo-utilitr.png" width="200"/>
