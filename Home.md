@@ -13,6 +13,7 @@ Liste des CR disponibles:
 * Compte-rendu du point d'étape du 24 août 2020: [ici](CR/CR_2020_08_24)
 * Compte-rendu du point d'étape du 10 octobre 2020: [ici](CR/CR_2020_10_02)
 * Compte-rendu du point d'étape du 12 décembre 2020: [ici](CR/CR_2020_12_04)
-* Compte-rendu du point d'étape du 20 janvier 2021: [ici](CR/CR_2020_01_20)
-* Compte-rendu du point d'étape du 24 mars 2021: [ici](CR/CR_2020_03_24)
+* Compte-rendu du point d'étape du 20 janvier 2021: [ici](CR/CR_2021_01_20)
+* Compte-rendu du point d'étape du 24 mars 2021: [ici](CR/CR_2021_03_24)
+* Compte-rendu du point d'étape du 24 mars 2021: [ici](CR/CR_2021_04_28)
 
